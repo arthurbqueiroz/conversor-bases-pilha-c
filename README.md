@@ -20,4 +20,4 @@ Nesta versão, os resultados são impressos no console durante o desempilhamento
 No terminal com GCC: gcc main.c solucoesPilha.c pilhaEstatica.c -o conversao
 
 ---
-**Arthur Barros de Queiroz** [Meu LinkedIn](www.linkedin.com/in/arthurbarrosdequeiroz)
+**Arthur Barros de Queiroz** (www.linkedin.com/in/arthurbarrosdequeiroz)
